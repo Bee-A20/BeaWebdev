@@ -1,0 +1,25 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}Hello SigninController!{% endblock %}
+
+{% block body %}
+<link rel="stylesheet" href="{{asset('styles/sign_in.css')}}">
+<link rel="stylesheet" href="{{asset('styles/app.css')}}">
+
+<div class="sign_in-wrapper">
+    <div class="sign_in-logo">
+        <!-- Replace src with your logo path -->
+        <img src="{{asset('PACUNLA_LOGOS/main_logo.png')}}" alt="Logo" class="logo-img" style="width:120px; height:120px;display:flex; justify-content:center; align-items:center; margin-top:20px; margin-bottom:30px; margin-left:40%;">
+        <h1 class="sign_in-text">Sign In</h1>
+    </div>
+    <form class="sign_in-form">
+        <label><b>Username</b></label>
+        <input type="text" placeholder="Username" name="username">
+        <label><b>Email</b></label>
+        <input type="email" placeholder="Email" name="email">
+        <label><b>Password</b></label>
+        <input type="password" placeholder="Password" name="password">
+        <button type="submit">Sign In</button>
+    </form>
+</div>
+{% endblock %}

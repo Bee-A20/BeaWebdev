@@ -1,0 +1,38 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}Hello LoginController!{% endblock %}
+
+{% block body %}
+<link rel="stylesheet" href="{{asset('styles/login.css')}}">
+<link rel="stylesheet" href="{{asset('styles/app.css')}}">
+
+{# <style>
+    .example-wrapper { margin: 1em auto; max-width: 800px; width: 95%; font: 18px/1.5 sans-serif;border:1px solid black; width:50%; height:50%; }
+    .example-wrapper code { background: #F5F5F5; padding: 2px 6px;  }
+</style> #}
+
+<div class="login-wrapper">
+    <div class="login-logo">
+        <!-- Replace src with your logo path -->
+        <img src="{{asset('PACUNLA_LOGOS/main_logo.png')}}" alt="Logo" class="logo-img" style="width:120px; height:120px;display:flex; justify-content:center; align-items:center; margin-top:20px; margin-bottom:30px; margin-left:40%;">
+        <h1 class="login-text">Login</h1>
+
+    </div>
+    <form class="login-form">
+    <label><b>Username</b></label>
+        <input type="text" placeholder="Username" name="username">
+     <label><b>Password</b></label>
+        <input type="password" placeholder="Password" name="password">
+        <!-- Removed remember me and forgot password -->
+        <button type="submit">Login</button>
+    </form>
+
+    {# <div class="example-wrapper"> --- IGNORE ---
+
+    {# This friendly message is coming from:
+    <ul>
+        <li>Your controller at <code>C:/Users/pc/beaTheProgrammer/src/Controller/LoginController.php</code></li>
+        <li>Your template at <code>C:/Users/pc/beaTheProgrammer/templates/login/index.html.twig</code></li>
+    </ul> #}
+</div>
+{% endblock %}
